@@ -1,0 +1,21 @@
+MICHAEL BROWN
+Backend Developer | michael.brown@email.com | (555) 567-8901
+
+SUMMARY
+Backend developer specializing in scalable Python services and database design.
+
+EXPERIENCE
+Backend Developer - FinTech Pro (2021-Present)
+- Designed high-throughput APIs with Python and FastAPI
+- Optimized PostgreSQL queries reducing latency by 40%
+- Implemented event-driven architecture with RabbitMQ
+
+Python Developer - SoftDev Co (2019-2021)
+- Built data processing pipelines with Python and Celery
+- Integrated third-party payment APIs
+
+SKILLS
+Python, FastAPI, PostgreSQL, Redis, RabbitMQ, Celery, Git
+
+EDUCATION
+B.S. Computer Science - Tech University (2019)

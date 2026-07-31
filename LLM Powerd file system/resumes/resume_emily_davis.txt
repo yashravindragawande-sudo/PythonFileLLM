@@ -1,0 +1,21 @@
+EMILY DAVIS
+Machine Learning Engineer | emily.davis@email.com | (555) 678-9012
+
+SUMMARY
+ML engineer with strong Python skills building production machine learning systems.
+
+EXPERIENCE
+ML Engineer - AI Innovations (2020-Present)
+- Deployed ML models using Python, PyTorch, and MLflow
+- Built feature pipelines with Python and Apache Spark
+- Improved model accuracy by 12% through feature engineering
+
+Data Analyst - Research Labs (2018-2020)
+- Analyzed datasets using Python, Pandas, and NumPy
+- Created visualization reports with Matplotlib
+
+SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, Spark, Pandas, SQL
+
+EDUCATION
+M.S. Artificial Intelligence - AI University (2020)

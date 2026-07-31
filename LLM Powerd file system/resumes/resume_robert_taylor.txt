@@ -1,0 +1,21 @@
+ROBERT TAYLOR
+Cloud Architect | robert.taylor@email.com | (555) 901-2345
+
+SUMMARY
+Cloud architect designing scalable solutions on AWS and Azure with Python automation.
+
+EXPERIENCE
+Cloud Architect - Enterprise Cloud (2018-Present)
+- Designed multi-region AWS architectures
+- Built infrastructure-as-code with Python and CloudFormation
+- Led cloud migration projects saving 30% in costs
+
+Solutions Engineer - CloudTech (2015-2018)
+- Implemented monitoring and logging solutions
+- Automated provisioning with Python scripts
+
+SKILLS
+Python, AWS, Azure, Terraform, CloudFormation, Kubernetes, Networking
+
+EDUCATION
+M.S. Cloud Computing - Online University (2015)

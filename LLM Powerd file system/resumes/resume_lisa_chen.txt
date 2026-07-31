@@ -1,0 +1,22 @@
+LISA CHEN
+Product Manager | lisa.chen@email.com | (555) 890-1234
+
+SUMMARY
+Technical product manager with a background in Python development and agile methodologies.
+
+EXPERIENCE
+Product Manager - ProductHub (2020-Present)
+- Led cross-functional teams delivering SaaS products
+- Defined requirements for Python-based analytics platform
+- Managed product roadmap and stakeholder communication
+
+Associate PM - TechStart (2018-2020)
+- Gathered user feedback and prioritized features
+- Collaborated with engineering on sprint planning
+
+SKILLS
+Product Strategy, Agile, JIRA, Python, SQL, User Research, Roadmapping
+
+EDUCATION
+MBA - Business School (2018)
+B.S. Computer Science - National University (2016)

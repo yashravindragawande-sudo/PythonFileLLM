@@ -1,0 +1,21 @@
+JANE SMITH
+Full Stack Developer | jane.smith@email.com | (555) 345-6789
+
+SUMMARY
+Full stack developer with expertise in Python backend services and modern JavaScript frameworks.
+
+EXPERIENCE
+Full Stack Developer - WebSolutions (2020-Present)
+- Developed REST APIs using Python and Flask
+- Built responsive frontends with React and TypeScript
+- Implemented authentication with OAuth 2.0
+
+Junior Developer - CodeLab (2018-2020)
+- Maintained Python Django applications
+- Wrote unit tests with pytest achieving 90% coverage
+
+SKILLS
+Python, Flask, Django, JavaScript, React, TypeScript, MongoDB, Redis
+
+EDUCATION
+B.S. Software Engineering - City College (2018)

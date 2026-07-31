@@ -1,0 +1,21 @@
+DAVID MILLER
+QA Engineer | david.miller@email.com | (555) 789-0123
+
+SUMMARY
+Quality assurance engineer with experience in test automation using Python and Selenium.
+
+EXPERIENCE
+QA Engineer - QualitySoft (2019-Present)
+- Built automated test suites in Python with pytest and Selenium
+- Integrated tests into CI/CD pipelines
+- Reduced manual testing time by 60%
+
+Test Analyst - AppTest Inc (2017-2019)
+- Performed manual and exploratory testing
+- Wrote test plans and bug reports
+
+SKILLS
+Python, pytest, Selenium, Jenkins, JIRA, Postman, Git
+
+EDUCATION
+B.S. Computer Science - State College (2017)

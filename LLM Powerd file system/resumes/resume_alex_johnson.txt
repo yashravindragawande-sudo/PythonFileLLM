@@ -1,0 +1,21 @@
+ALEX JOHNSON
+DevOps Engineer | alex.johnson@email.com | (555) 456-7890
+
+SUMMARY
+DevOps engineer focused on cloud infrastructure, automation, and Python scripting for operations.
+
+EXPERIENCE
+DevOps Engineer - CloudFirst (2019-Present)
+- Managed AWS infrastructure with Terraform
+- Built automation scripts in Python and Bash
+- Implemented Kubernetes deployments for microservices
+
+Systems Administrator - IT Services (2017-2019)
+- Maintained Linux servers and monitoring systems
+- Automated deployments with Ansible
+
+SKILLS
+Python, Bash, AWS, Terraform, Kubernetes, Docker, Jenkins, Linux
+
+EDUCATION
+B.S. Information Technology - Regional University (2017)
